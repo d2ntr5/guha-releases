@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Guha</title>
+    <item>
+      <title>Guha 0.1.0</title>
+      <pubDate>Tue, 15 Dec 2026 17:04:03 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>
+section h3 { margin: 0 0 2px; font-size: 1.05em; }
+section h3 small { font-weight: normal; color: #8E8E93; margin-left: 6px; }
+section .tag { font-size: 0.8em; font-weight: bold; color: #fff; background: #0A84FF; border-radius: 4px; padding: 0 5px; margin-left: 6px; }
+section ul { margin: 0 0 12px; padding-left: 18px; }
+.sparkle-installed-version > * { display: none; }
+.sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
+.sparkle-installed-version ~ section { display: none; }
+</style>
+<section data-sparkle-version="28" data-v="0.1.0"><h3>v0.1.0<span class="tag">설치할 버전</span><small>2026-12-16</small></h3>
+<ul>
+<li>첫 버전. 메뉴 막대에서 켜면 내 AWS 서버(서울 · 오리건)를 켜고 WireGuard로 연결합니다.</li>
+<li>초대받은 구글 계정으로 로그인합니다.</li>
+<li>태우는 범위를 고릅니다: 「전체」, 「일부」(도메인 · IP 대역, 포함 또는 제외), 「앱만」. DNS는 늘 터널로 묻고, 킬 스위치와 IPv6 막기가 있습니다.</li>
+<li>IP는 켤 때마다, 매일 04:00에, 「지금 바꾸기」를 누를 때 바뀝니다.</li>
+<li>관리자는 설정 › 관리에서 전송량 추이를 보고 사람을 초대하거나 뺍니다.</li>
+<li>모르는 와이파이에 새로 붙으면 자동으로 켭니다. 집 · 회사는 「믿는 와이파이」에 넣어 둡니다.</li>
+</ul>
+<h4>알려진 제한</h4>
+<ul>
+<li>서버가 켜지는 동안(13~20초)과 출발지 · 설정을 바꿔 다시 연결하는 동안은 평소 길로 나갑니다. 킬 스위치는 연결된 뒤부터 막습니다.</li>
+<li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기 때 1~4초쯤 끊깁니다.</li>
+<li>공용 와이파이 자동 연결은 실제 와이파이에서 아직 확인하지 못했습니다.</li>
+</ul></section>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.1.0.zip" length="6935590" type="application/octet-stream" sparkle:edSignature="JtI5+FiVPXpsAoaytLvPftlUUvwHEGb15BDyjMDJJ36CEyrC2FwRyvONbiO2Oq5/pG/w7E0elyuxPvAo9SPRBA=="/>
+    </item>
+  </channel>
+</rss>
