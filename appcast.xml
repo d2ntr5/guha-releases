@@ -3,10 +3,10 @@
   <channel>
     <title>Guha</title>
     <item>
-      <title>Guha 0.2.0</title>
-      <pubDate>Wed, 16 Dec 2026 02:23:57 GMT</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <title>Guha 0.2.1</title>
+      <pubDate>Wed, 16 Dec 2026 20:08:03 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,12 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="38" data-v="0.2.0"><h3>v0.2.0<span class="tag">설치할 버전</span><small>2026-12-16</small></h3>
+<section data-sparkle-version="45" data-v="0.2.1"><h3>v0.2.1<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<ul>
+<li>서버 문을 쓰는 동안에만, 그것도 내 맥이 들어오는 주소에만 엽니다. 서버가 실제로 패킷을 받아 본 주소만 열고, 아직 모르거나 소식이 끊기면 다시 모두 열어 연결이 막히지 않게 합니다.</li>
+<li>끄면 바로 문을 닫습니다.</li>
+</ul></section>
+<section data-sparkle-version="38" data-v="0.2.0"><h3>v0.2.0<small>2026-12-16</small></h3>
 <ul>
 <li><b>사용자마다 자기 서버를 갖습니다.</b> 초대하면 그 사람만 쓰는 서버를 고른 출발지마다 만들고(1~2분), 빼면 서버와 디스크도 지웁니다. 최대 5명(관리자 포함)입니다.</li>
 <li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기는 내 IP만 바꿉니다. 매일 바꾸기는 설정 › 일반에서 켜고 끌 수 있습니다.</li>
@@ -60,7 +65,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기 때 1~4초쯤 끊깁니다.</li>
 <li>공용 와이파이 자동 연결은 실제 와이파이에서 아직 확인하지 못했습니다.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.0.zip" length="7184527" type="application/octet-stream" sparkle:edSignature="IJkiH9PvnSReWictkBtqyhpvZYqrIATuWv9cbDGYoFI/ojmcWj5/Vmq7v0h0o39tmN5y8Qc491KKZAFCq383Dw=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.1.zip" length="7208333" type="application/octet-stream" sparkle:edSignature="JiTh1tKz/mXtde4P1+wkjTV14wpzyAHM480fGuENYZUxgEjNWGLAX2pBNN44cQ8T1Nfo9Vs3d5QIJMKwf5fzBA=="/>
     </item>
   </channel>
 </rss>
