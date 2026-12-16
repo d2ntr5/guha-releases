@@ -3,10 +3,10 @@
   <channel>
     <title>Guha</title>
     <item>
-      <title>Guha 0.2.1</title>
-      <pubDate>Wed, 16 Dec 2026 20:08:03 GMT</pubDate>
-      <sparkle:version>45</sparkle:version>
-      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <title>Guha 0.2.2</title>
+      <pubDate>Wed, 16 Dec 2026 21:51:48 GMT</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,14 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="45" data-v="0.2.1"><h3>v0.2.1<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<section data-sparkle-version="51" data-v="0.2.2"><h3>v0.2.2<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<ul>
+<li>붙어 있는 동안 서버 문이 가끔 모든 주소로 도로 열리던 것을 고쳤습니다. 터널이 다시 세워지는 것을 「네트워크가 바뀜」으로 잘못 보던 탓입니다. 이제 와이파이 · 유선이 실제로 바뀐 때만 서버에 다시 알립니다.</li>
+<li>끄는 중에는 문을 열지 않습니다.</li>
+<li>서버에 터널 상태를 알릴 때마다 설정 › 로그에 적습니다.</li>
+<li>처음 설치해 확장을 허용할 때의 안내를 macOS 27.3 화면에 맞게 고쳤습니다. 「로그인 항목」 화면을 끝까지 내려 「확장 프로그램」 › 「네트워크 확장 프로그램」에서 켜야 한다고 알려 줍니다.</li>
+</ul></section>
+<section data-sparkle-version="45" data-v="0.2.1"><h3>v0.2.1<small>2026-12-17</small></h3>
 <ul>
 <li>서버 문을 쓰는 동안에만, 그것도 내 맥이 들어오는 주소에만 엽니다. 서버가 실제로 패킷을 받아 본 주소만 열고, 아직 모르거나 소식이 끊기면 다시 모두 열어 연결이 막히지 않게 합니다.</li>
 <li>끄면 바로 문을 닫습니다.</li>
@@ -65,7 +72,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기 때 1~4초쯤 끊깁니다.</li>
 <li>공용 와이파이 자동 연결은 실제 와이파이에서 아직 확인하지 못했습니다.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.1.zip" length="7208333" type="application/octet-stream" sparkle:edSignature="JiTh1tKz/mXtde4P1+wkjTV14wpzyAHM480fGuENYZUxgEjNWGLAX2pBNN44cQ8T1Nfo9Vs3d5QIJMKwf5fzBA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.2.zip" length="7214327" type="application/octet-stream" sparkle:edSignature="MANgOfWkamqDRmTeB9STvFWpMGSdWaGqlQjX63bthOHsAywHCkLlKiIUQIDv44tcY+S0l/wVkyzZnLTHWVPcCw=="/>
     </item>
   </channel>
 </rss>
