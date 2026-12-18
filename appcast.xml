@@ -3,10 +3,10 @@
   <channel>
     <title>Guha</title>
     <item>
-      <title>Guha 0.2.6</title>
-      <pubDate>Fri, 18 Dec 2026 04:16:22 GMT</pubDate>
-      <sparkle:version>69</sparkle:version>
-      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <title>Guha 0.2.7</title>
+      <pubDate>Fri, 18 Dec 2026 18:40:24 GMT</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,13 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="69" data-v="0.2.6"><h3>v0.2.6<span class="tag">설치할 버전</span><small>2026-12-18</small></h3>
+<section data-sparkle-version="77" data-v="0.2.7"><h3>v0.2.7<span class="tag">설치할 버전</span><small>2026-12-19</small></h3>
+<ul>
+<li>설정 › 관리에서 사람을 초대하면 <b>서버가 만들어지는 과정을 보여 주는 창</b>이 뜹니다. 다섯 단계(DynamoDB 항목 기록 · EC2 RunInstances · 인스턴스 pending → running · UserData(cloud-init) 실행 · StopInstances)가 차례로 체크되고, 걸린 시간이 함께 보입니다. 창을 닫아도 계속 만들며, 「만드는 중」 칩을 누르면 다시 열립니다.</li>
+<li>만들지 못하면 어느 단계에서 막혔는지와 AWS 가 준 이유를 보여 주고, 그 자리에서 다시 만들 수 있습니다.</li>
+<li>출발지를 더할 때(「＋ 오리건」)도 같은 창이 뜹니다.</li>
+</ul></section>
+<section data-sparkle-version="69" data-v="0.2.6"><h3>v0.2.6<small>2026-12-18</small></h3>
 <ul>
 <li>껐는데도 서버가 내 주소를 열어 둔 채로 두는 일이 있던 것을 고쳤습니다(끄기 직전에 보낸 신호가 늦게 닿으면 생겼고, 다음에 끌 때까지 1분 남짓 열려 있었습니다).</li>
 <li>다시 켤 때 설정 › 로그에 「서버에 알림: 붙음」 줄이 더 적히지 않던 것을 고쳤습니다.</li>
@@ -89,7 +95,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기 때 1~4초쯤 끊깁니다.</li>
 <li>공용 와이파이 자동 연결은 실제 와이파이에서 아직 확인하지 못했습니다.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.6.zip" length="7227470" type="application/octet-stream" sparkle:edSignature="WHo2aq6zRCaDSbqkP3uInKpXyiNrV7iSxdix+m/sFmGM3CWNi7+goS86bKW2hcYqfYTSnjhi100sSMS7yEFVBQ=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.7.zip" length="7331204" type="application/octet-stream" sparkle:edSignature="XzS5rKJZJR//Ogl/3GA5REwUuI4p85/1vNZXWMiqbqwORea0Zp5n4/hz3ZFWdz4H1aTkW6x4h/JWm2PBPAC9AQ=="/>
     </item>
   </channel>
 </rss>
