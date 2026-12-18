@@ -3,10 +3,10 @@
   <channel>
     <title>Guha</title>
     <item>
-      <title>Guha 0.2.8</title>
-      <pubDate>Fri, 18 Dec 2026 19:12:26 GMT</pubDate>
-      <sparkle:version>79</sparkle:version>
-      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
+      <title>Guha 0.2.9</title>
+      <pubDate>Fri, 18 Dec 2026 19:25:06 GMT</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,11 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="79" data-v="0.2.8"><h3>v0.2.8<span class="tag">설치할 버전</span><small>2026-12-19</small></h3>
+<section data-sparkle-version="81" data-v="0.2.9"><h3>v0.2.9<span class="tag">설치할 버전</span><small>2026-12-19</small></h3>
+<ul>
+<li>서버 만드는 과정 창이 떠 있는 동안 2초마다 상태를 읽습니다. 마지막 줄이 실제보다 1분쯤 늦게 체크되던 것과, 중간 단계가 멈춘 것처럼 보이던 것을 고쳤습니다.</li>
+</ul></section>
+<section data-sparkle-version="79" data-v="0.2.8"><h3>v0.2.8<small>2026-12-19</small></h3>
 <ul>
 <li>서버 만드는 과정 창에서 마지막 줄(StopInstances)이 실제로 멈추기 10여 초 전에 체크되던 것을 고쳤습니다. 이제 준비되면 4/5 로 두고, 인스턴스가 정말 멈춘 뒤에 5/5 가 됩니다. 제목과 「확인」 단추는 전처럼 준비된 때 바로 나옵니다.</li>
 </ul></section>
@@ -99,7 +103,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기 때 1~4초쯤 끊깁니다.</li>
 <li>공용 와이파이 자동 연결은 실제 와이파이에서 아직 확인하지 못했습니다.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.8.zip" length="7333351" type="application/octet-stream" sparkle:edSignature="kW3cTA+s2No7SYvB00yd2I0ZVIqb30Y7ZTGOMdmMhiUUnWDDAvBcr2C5hX1DKfdKTeQPtLwFmQGTZ6ZCrX94DA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.9.zip" length="7344801" type="application/octet-stream" sparkle:edSignature="Koz3GNn4oSdh/mEVmyTCZEv2LfS+zQOLAC9RUEisSbfNIJYXuE+NeGJd/Pla16ifbhlZaroyiluoizOShidfAA=="/>
     </item>
   </channel>
 </rss>
