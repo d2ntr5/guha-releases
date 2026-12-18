@@ -3,10 +3,10 @@
   <channel>
     <title>Guha</title>
     <item>
-      <title>Guha 0.2.5</title>
-      <pubDate>Thu, 17 Dec 2026 13:01:13 GMT</pubDate>
-      <sparkle:version>63</sparkle:version>
-      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <title>Guha 0.2.6</title>
+      <pubDate>Fri, 18 Dec 2026 04:16:22 GMT</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 section h3 { margin: 0 0 2px; font-size: 1.05em; }
@@ -17,7 +17,12 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 .sparkle-installed-version::after { content: "v" attr(data-v) " (지금 버전) 이전 내용은 보여 주지 않습니다."; display: block; color: #8E8E93; font-size: 0.9em; border-top: 1px solid rgba(128,128,128,.3); padding-top: 6px; }
 .sparkle-installed-version ~ section { display: none; }
 </style>
-<section data-sparkle-version="63" data-v="0.2.5"><h3>v0.2.5<span class="tag">설치할 버전</span><small>2026-12-17</small></h3>
+<section data-sparkle-version="69" data-v="0.2.6"><h3>v0.2.6<span class="tag">설치할 버전</span><small>2026-12-18</small></h3>
+<ul>
+<li>껐는데도 서버가 내 주소를 열어 둔 채로 두는 일이 있던 것을 고쳤습니다(끄기 직전에 보낸 신호가 늦게 닿으면 생겼고, 다음에 끌 때까지 1분 남짓 열려 있었습니다).</li>
+<li>다시 켤 때 설정 › 로그에 「서버에 알림: 붙음」 줄이 더 적히지 않던 것을 고쳤습니다.</li>
+</ul></section>
+<section data-sparkle-version="63" data-v="0.2.5"><h3>v0.2.5<small>2026-12-17</small></h3>
 <ul>
 <li>처음 켠 뒤 서버 문이 내 주소 하나로 좁혀지기까지 30초 넘게 걸리던 것을 줄였습니다. 붙은 직후에는 서버를 자주 확인합니다.</li>
 </ul></section>
@@ -84,7 +89,7 @@ section ul { margin: 0 0 12px; padding-left: 18px; }
 <li>「지금 바꾸기」와 매일 04:00의 IP 바꾸기 때 1~4초쯤 끊깁니다.</li>
 <li>공용 와이파이 자동 연결은 실제 와이파이에서 아직 확인하지 못했습니다.</li>
 </ul></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.5.zip" length="7227425" type="application/octet-stream" sparkle:edSignature="5Zf4BEfEaOVuCyzQClqIv/H6B3eTsNzkVt+Q2Ap9mixdW1/EsoSE1exhJJNDUB0KPeGBR8H8FqogkVnrRbvXCA=="/>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/guha-releases/main/releases/Guha-0.2.6.zip" length="7227470" type="application/octet-stream" sparkle:edSignature="WHo2aq6zRCaDSbqkP3uInKpXyiNrV7iSxdix+m/sFmGM3CWNi7+goS86bKW2hcYqfYTSnjhi100sSMS7yEFVBQ=="/>
     </item>
   </channel>
 </rss>
